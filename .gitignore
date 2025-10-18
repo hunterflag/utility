@@ -11,6 +11,8 @@ target/
 *.iws
 *.iml
 *.ipr
+### 只保存程式碼,不保存IDE設定 ###
+.idea/*
 
 ### Eclipse ###
 .apt_generated

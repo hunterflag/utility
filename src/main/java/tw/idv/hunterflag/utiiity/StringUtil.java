@@ -1,4 +1,4 @@
-package tw.idv.hunterflag.utiliity;
+package tw.idv.hunterflag.utiiity;
 
 public class StringUtil {
     /**
@@ -48,6 +48,5 @@ public class StringUtil {
         String fillingString = "ab";
         String newString = padding(originalString, afterLength, fillingString, true);
         System.out.println(newString);
-        assert
     }
 }
